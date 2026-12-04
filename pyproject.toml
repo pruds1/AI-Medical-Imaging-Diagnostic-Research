@@ -1,0 +1,14 @@
+[project]
+name = "imaging-research-sandbox"
+version = "1.0.0"
+description = "Synthetic image-patch research baseline"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["imaging_lab*"]
